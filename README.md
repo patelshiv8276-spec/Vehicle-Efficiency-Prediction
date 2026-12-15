@@ -5,6 +5,12 @@ An end-to-end machine learning project for predicting
 vehicle fuel efficiency and analyzing automotive
 performance using historical vehicle specifications.
 
+## Live Application
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://vehicle-efficiency-prediction-sp.streamlit.app/)
+
+[Launch Vehicle Efficiency Prediction App](https://vehicle-efficiency-prediction-sp.streamlit.app/)
+
 ## Project Overview
 
 This project combines data analysis, machine learning,

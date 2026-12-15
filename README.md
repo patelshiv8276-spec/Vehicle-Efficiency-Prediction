@@ -220,3 +220,17 @@ Shiv Patel
 
 AI-assisted development was used for code generation,
 debugging, documentation, and interface design.
+
+
+## License
+
+The original project code is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
+
+Third-party vehicle datasets are subject to their original
+licensing and redistribution terms.
+
+Data sources:
+- https://www.fueleconomy.gov/
+- https://github.com/ajhenry/searchable-car-database
+
